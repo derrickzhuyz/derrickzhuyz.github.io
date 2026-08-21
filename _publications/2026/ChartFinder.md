@@ -1,11 +1,11 @@
 ---
-title:          "Boosting Text-to-Chart Retrieval through Training with Synthesized Semantic Insights"
-date:           2025-05-11 00:20:00 +0800
+title:          "Boosting Text-to-Chart Retrieval through Synthesized Hierarchical Insights"
+date:           2026-08-21 00:20:00 +0800
 selected:       false
 # pub:            "ArXiv"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
-pub_last:       ' <span class="badge badge-publication badge-info">ArXiv</span>'
+pub_last:       ' <span class="badge badge-publication badge-success">EMNLP 2026 Main</span>'
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Poster</span>'
 # pub_date:       "2024"
 
@@ -16,7 +16,8 @@ authors:
   - Yifan WU
   - Lutao YAN
   - Yizhang ZHU
-  - Yinan MEI
+  - Yenchi TSENG
+  - Yong WANG
   - Jiannan WANG
   - Nan TANG
   - Yuyu LUO
