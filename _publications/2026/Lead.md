@@ -21,6 +21,6 @@ authors:
   - Nan TANG
   - Yuyu LUO
 links:
-  Paper: https://arxiv.org/abs/2505.07437
+  Paper: https://www.vldb.org/pvldb/vol19/p426-luo.pdf
   Code: https://github.com/HKUSTDial/LEAD
 ---
