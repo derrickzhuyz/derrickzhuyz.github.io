@@ -90,11 +90,17 @@ awards:
 #   date: 2020/12
 
 service:
+- type: Committee Chair
+  item: KDD Cup 2026 – Data Agents for Complex Data Analysis Track
+- type: Session Chair
+  item: VLDB 2026 Satellite – LLMs for Data Management
 - type: Reviewer
-  item: ADS@VLDB 2026, NeurIPS 2025
+  item: IEEE TKDE, ADS@VLDB 2026, NeurIPS 2025, ACL Rolling Review
 # - type: Subreviewer
 #   item: VLDB 2025, ICLR 2025, KDD 2025, COLM 2025
-- type: Teaching Assistant
-  item: DSAA 6100 Data-centric AI Practical Lab (Master's Level)
-- type: Others
-  item: Committee Chair of KDD Cup 2026 (Data Agents for Complex Data Analysis)
+# - type: Teaching Assistant
+#   item: "2026 Fall UFUG1601: Introduction to Computer Science (Undergraduate Level)"
+# - type: Teaching Assistant
+#   item: "2025 Fall DSAA6100: Data-centric Artificial Intelligence Practical Lab (Master’s Level)"
+# - type: Teaching Assistant
+#   item: "Summer School: Multi-Agent Financial Data Analysis System (Undergraduate Level)"
