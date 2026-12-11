@@ -5,7 +5,7 @@ navbar_name: "Yizhang ZHU"
 positions:
 # - logo: /assets/images/badges/hkust.svg  # Logo is optional
 #   name: M.Phil. Student in Data Science and Analytics
-- name: Ph.D. Student @ <a href="https://github.com/HKUSTDial">HKUST (Guangzhou) DIAL</a>
+- name: Ph.D. Candidate @ <a href="https://github.com/HKUSTDial">HKUST (Guangzhou) DIAL</a>
 
 
 gscholar: eAkUamUAAAAJ&hl
@@ -23,7 +23,7 @@ cv: /assets/docs/academic_resume.pdf
 short_bio: >-
   <p> <strong>👋 Hi, welcome to my page!</strong>
   <p>
-    I'm a Ph.D. student in Data Science and Analytics, supervised by <a href="https://luoyuyu.vip/">Prof. Yuyu LUO</a> at the <a href="https://www.hkust-gz.edu.cn/">Hong Kong University of Science and Technology (Guangzhou)</a>, where I also completed my M.Phil. studies. Prior to that, I obtained my B.Eng. degree in Computer Science and Technology from <a href="https://www.cqu.edu.cn/">Chongqing University</a>. 
+    I'm a Ph.D. candidate in Data Science and Analytics, supervised by <a href="https://luoyuyu.vip/">Prof. Yuyu LUO</a> at the <a href="https://www.hkust-gz.edu.cn/">Hong Kong University of Science and Technology (Guangzhou)</a>, where I also completed my M.Phil. studies. Prior to that, I obtained my B.Eng. degree in Computer Science and Technology from <a href="https://www.cqu.edu.cn/">Chongqing University</a>.
     My research centers on Data + AI. Currently, I'm particularly interested in Data Agents and AI for Databases.
   </p>
   <p>
@@ -40,7 +40,7 @@ portrait_caption: >-
 education:
 - name: The Hong Kong University of Science and Technology (Guangzhou)
   logo: /assets/images/badges/hkust.svg
-  position: Ph.D. Student in Data Science and Analytics
+  position: Ph.D. Candidate in Data Science and Analytics
   date: Sept. 2025 - Present
 - name: The Hong Kong University of Science and Technology (Guangzhou)
   logo: /assets/images/badges/hkust.svg
@@ -91,9 +91,9 @@ awards:
 
 service:
 - type: Committee Chair
-  item: KDD Cup 2026 – Data Agents for Complex Data Analysis Track
+  item: KDD Cup 2026 - Data Agents for Complex Data Analysis Track
 - type: Session Chair
-  item: VLDB 2026 Satellite – LLMs for Data Management
+  item: VLDB 2026 Satellite - LLMs for Data Management
 - type: Reviewer
   item: IEEE TKDE, ADS@VLDB 2026, NeurIPS 2025, ACL Rolling Review
 # - type: Subreviewer
