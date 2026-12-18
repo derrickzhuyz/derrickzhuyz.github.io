@@ -1,6 +1,6 @@
 ---
 title:          "🌟 A Survey of Data Agents: Emerging Paradigm or Overstated Hype?"
-date:           2026-12-31 00:20:00 +0800
+date:           2027-12-31 00:20:00 +0800
 selected:       true
 pinned:         0 
 # pub:            "ArXiv"

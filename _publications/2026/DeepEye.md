@@ -1,6 +1,6 @@
 ---
 title:          "DeepEye: A Steerable Self-driving Data Agent System"
-date:           2026-03-09 00:00:00 +0800
+date:           2026-06-09 00:00:00 +0800
 selected:       true
 # pub:            "ArXiv"
 # pub_pre:        "Submitted to "

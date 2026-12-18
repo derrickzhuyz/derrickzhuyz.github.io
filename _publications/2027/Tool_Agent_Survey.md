@@ -1,11 +1,11 @@
 ---
 title:          "How to Make Tool-Using LLM Agents Efficient? A Survey"
-date:           2026-03-01 00:20:00 +0800
+date:           2027-03-09 00:20:00 +0800
 selected:       false
 # pub:            "ArXiv"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
-pub_last:       ' <span class="badge badge-publication badge-info">ArXiv</span>'
+pub_last:       ' <span class="badge badge-publication badge-success">EACL 2027 Findings</span>'
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Poster</span>'
 # pub_date:       "2024"
 

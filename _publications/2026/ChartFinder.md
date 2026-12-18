@@ -1,6 +1,6 @@
 ---
 title:          "Boosting Text-to-Chart Retrieval through Synthesized Hierarchical Insights"
-date:           2026-08-21 00:20:00 +0800
+date:           2026-03-08 00:20:00 +0800
 selected:       false
 # pub:            "ArXiv"
 # pub_pre:        "Submitted to "

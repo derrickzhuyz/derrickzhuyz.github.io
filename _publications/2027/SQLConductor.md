@@ -1,6 +1,6 @@
 ---
 title:          "SQLConductor: Search-to-Policy Learning for Step-wise Text-to-SQL Orchestration"
-date:           2026-12-16 00:30:00 +0800
+date:           2027-08-23 00:30:00 +0800
 selected:       true
 # pub:            "ArXiv"
 # pub_pre:        "Submitted to "

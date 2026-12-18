@@ -1,6 +1,6 @@
 ---
 title:          "LEAD: Iterative Data Selection for Efficient LLM Instruction Tuning"
-date:           2025-10-16 00:20:00 +0800
+date:           2026-12-01 08:30:00 +0800
 selected:       true
 # pub:            "ArXiv"
 # pub_pre:        "Submitted to "
